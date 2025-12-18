@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <link rel="stylesheet" href="styles.css" />
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Rubiks Cube 3D</title>
+  <script src="libraries/p5.js"></script>
+  <script src="https://unpkg.com/ml5@latest/dist/ml5.min.js"></script>
+  <!-- <script src="libraries/p5.sound.js"></script> -->
+
+  <script src="cube.js"></script>
+  <script src="moves.js"></script>
+  <script src="sketch.js"></script>
+  <script src="scripts.js"></script>
+  <!-- The AI that is used -->
+  <!-- <script src="AI.js"></script> -->
+  <script src="storedStates.js"></script>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Welcome to Firebase Hosting</title>
+
+
+  <!-- update the version number as needed -->
+  <script defer src="/__/firebase/9.15.0/firebase-app-compat.js"></script>
+  <!-- include only the Firebase features as you need -->
+  <script defer src="/__/firebase/9.15.0/firebase-auth-compat.js"></script>
+  <script defer src="/__/firebase/9.15.0/firebase-database-compat.js"></script>
+  <script defer src="/__/firebase/9.15.0/firebase-firestore-compat.js"></script>
+  <script defer src="/__/firebase/9.15.0/firebase-functions-compat.js"></script>
+  <script defer src="/__/firebase/9.15.0/firebase-messaging-compat.js"></script>
+  <script defer src="/__/firebase/9.15.0/firebase-storage-compat.js"></script>
+  <script defer src="/__/firebase/9.15.0/firebase-analytics-compat.js"></script>
+  <script defer src="/__/firebase/9.15.0/firebase-remote-config-compat.js"></script>
+  <script defer src="/__/firebase/9.15.0/firebase-performance-compat.js"></script>
+  <!-- 
+  initialize the SDK after all desired features are loaded, set useEmulator to false
+  o avoid connecting the SDK to running emulators.
+  -->
+  <script defer src="/__/firebase/init.js?useEmulator=true"></script>
+
+</head>
+
+<body>
+  <div class="main-cube">
+    <div class="container">
+      <div class="box">
+
+      </div>
+    </div>
+  </div>
+  <div class="form">
+    <input id="moves" type="text" name="name" autocomplete="off" required>
+    <label for="name" class="label-name">
+      <span class="contant-name">Moves:</span>
+    </label>
+  </div>
+  <div class="button-container">
+    <div class="button-inner">
+      <button class="scramble">Scramble</button>
+    </div>
+    <div class="button-inner">
+      <button class="run">Run</button>
+    </div>
+    <div class="button-inner">
+      <button class="solve">Solve</button>
+    </div>
+    <div class="button-inner">
+      <button class="next">Next</button>
+    </div>
+    <div class="button-inner">
+      <button class="all">All</button>
+    </div>
+  </div>
+  <div class="help">
+    <div class="cubeContainer">
+      <div class="container">
+        <div class="box">
+
+        </div>
+      </div>
+    </div>
+    <div class="colorContainer"></div>
+    <div class="movesContainer"></div>
+  </div>
+
+</body>
+
+</html>
